@@ -2,6 +2,7 @@
 
 import os
 
+# Gate: one UTF-8 line, 1-160 characters; this line is 90.
 LINE = (
     "Months ago I stopped dropping yellow leaves to get your attention. "
     "You just swept them up."
